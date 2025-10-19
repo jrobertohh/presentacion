@@ -1,0 +1,25 @@
+# Entornos
+venv/
+.venv/
+~/.venvs/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Archivos PPT generados
+*.ppt
+*.pptx
+*.png
+*.jpg
+
+# Secretos
+*.env
+.env
